@@ -1,0 +1,60 @@
+Every GraphQL API on its core, will have 2 elements:
+Query, Mutation
+Query - all of the fields and definition of data that you're going to have in your API
+An example will be a "Get User Query"
+
+GraphQL in this project is being used to help create the server.
+But technically, GraphQL is just a layer that exists in between the front-end and the back-end.
+What it does is it helps you create type definitions and standardize data between your BE and FE.
+
+Query deals with reading the data, whereas Mutation deals with everything else.
+So, somewhere in our server, we'll have to create a variable called typeDefs
+This will represent the type definitions for our queries and mutations.
+This has a very specific notation, and it uses the GraphQL notation.
+
+The typeDefs are just defining the types.
+It's not actually telling your API how to deal with the data.
+We have to write a function that is going to be resolving that data into that Query.
+
+Same thing goes with Mutations.
+If I define a mutation to create a user or delete a user,
+I'll need to create a function that is going to resolve that action of creating or deleting.
+Those functions are called resolvers.
+
+In summary, there are 4 crucial terms that we need to understand in order to use GraphQL.
+Query
+Mutation
+Type Definitions
+Resolvers
+
+Why do we put Type Definitions in Backticks (``)?
+GraphQL has an actual programming language.
+We'll have to write it in between backticks so that Apollo Server understands how we are defining our types.
+
+At the root of every GraphQL API, there are two types that we have to define. 
+The type Query, and the type Mutation.
+
+10:55
+GraphQL has a built in type called ID.
+Similar to ID, GraphQL has a couple of primitive types that come with the language like Float.
+
+A query is telling us how to deal with getting data from our API.
+
+In GraphQL, if you want to return a list of users, you have to wrap it around square brackets. to represent that you want to return a list. 
+
+The parent would allow us to access the parent type. In this case, it will allow us to access the Query.
+
+Instead of just showing an empty page whenever you access your server, it will show you this UI that will allow you to test and execute queries in your API.
+
+How do I run a GraphQL operation?
+Imagine that if we were in the front-end, calling this API, how would I execute an operation to get all of the users?
+In the front-end, you can create a query called GetUsers.
+What this query does is it allows us to specify which of our queries we want to access information.
+For example, I want to access information from the getUsers query.
+And then, it allows us to specify exactly what we want from this query which is the best part from GraphQL.
+We defined, the getUsers query and it returns back an entire user.
+But in the front-end, we can specify if we only want the age, name, etc.
+
+
+https://chatgpt.com/s/t_6989b3c879f48191b95fa06f0733dc29
+https://chatgpt.com/s/t_6989b38a3ce4819183ff65d1b50605bb

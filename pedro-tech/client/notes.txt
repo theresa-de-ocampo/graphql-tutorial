@@ -1,0 +1,6 @@
+Get User By ID
+query GetUserById($id: ID!) - this is what we pass to Apollo Client
+So, if we defined that we need an ID in the query definition at the very top,
+then the useQuery hook will allow us to pass that ID.
+
+Technically, we can define multiple queries that all require IDs inside of it.
